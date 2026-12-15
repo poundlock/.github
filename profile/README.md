@@ -1,10 +1,16 @@
-<p align="center"><img src="https://github.com/poundlock.png?size=160" width="80" height="80" alt="poundlock"></p>
+<div align="center">
 
-<h1 align="center">poundlock</h1>
+<img src="https://avatars.githubusercontent.com/u/358854936?s=200&v=4" width="96" height="96" alt="poundlock">
 
-<p align="center"><b>A ten-role software team, as a Claude Code plugin.</b></p>
+# poundlock
 
-<p align="center"><a href="https://poundlock.irmox.com">Website</a> · <a href="https://github.com/poundlock/poundlock-skills">Plugin repo</a></p>
+**A ten-role software team, as a Claude Code plugin.**
+
+<a href="https://poundlock.irmox.com">Website</a> · <a href="https://github.com/poundlock/poundlock-skills">Plugin repo</a>
+
+**English** · [简体中文](#chinese)
+
+</div>
 
 Type one command and your session becomes the project manager: it freezes your request into a contract, then dispatches the work in layers to product, architecture, implementation, testing and acceptance roles.
 
@@ -26,12 +32,21 @@ Requirements, usage and known limits are in the [plugin repo's README](https://g
 | [poundlock-skills](https://github.com/poundlock/poundlock-skills) | The plugin |
 | [poundlock-site](https://github.com/poundlock/poundlock-site) | One-page website, in English and Chinese |
 
-<details>
-<summary>中文</summary>
+---
 
-<br>
+<a id="chinese"></a>
+
+<div align="center">
+
+# poundlock
 
 **十角色软件开发团队，一个 Claude Code 插件。**
+
+<a href="https://poundlock.irmox.com">官网</a> · <a href="https://github.com/poundlock/poundlock-skills">插件仓库</a>
+
+[English](#poundlock) · **简体中文**
+
+</div>
 
 敲一条命令，你的会话就成为项目经理：它把你的需求冻结成契约，再分层派给产品、架构、实现、测试与验收各角色。
 
@@ -42,5 +57,3 @@ Requirements, usage and known limits are in the [plugin repo's README](https://g
 安装命令同上，在要让团队干活的项目目录下执行。前提、用法和已知边界见[插件仓库的 README](https://github.com/poundlock/poundlock-skills#readme)。
 
 [官网](https://poundlock.irmox.com) · [插件仓库](https://github.com/poundlock/poundlock-skills)
-
-</details>
