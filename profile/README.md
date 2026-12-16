@@ -27,10 +27,7 @@ claude plugin install poundlock@poundlock --scope local
 
 Requirements, usage and known limits are in the [plugin repo's README](https://github.com/poundlock/poundlock-skills#readme).
 
-| Repository | What it is |
-| --- | --- |
-| [poundlock-skills](https://github.com/poundlock/poundlock-skills) | The plugin |
-| [poundlock-site](https://github.com/poundlock/poundlock-site) | One-page website, in English and Chinese |
+[Website](https://poundlock.irmox.com) · [Plugin repo](https://github.com/poundlock/poundlock-skills)
 
 ---
 
