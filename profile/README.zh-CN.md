@@ -25,6 +25,6 @@ claude plugin marketplace add poundlock/poundlock-skills --scope local
 claude plugin install poundlock@poundlock --scope local
 ```
 
-前提、用法和已知边界见[插件仓库的 README](https://github.com/poundlock/poundlock-skills#readme)。
+前提、用法和已知边界见[插件仓库的中文 README](https://github.com/poundlock/poundlock-skills/blob/main/README.zh-CN.md)。
 
 [官网](https://poundlock.irmox.com) · [插件仓库](https://github.com/poundlock/poundlock-skills)
